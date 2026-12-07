@@ -182,3 +182,9 @@ graphic-centaur-*.json
 
 # site export staging (export_site_day_v1.py): a regenerable mirror of the HF dataset mvpeav/cbb-sims-2027, like cfb-props-sim
 data/processed/site_stage*/
+
+# CBBD-derived line tables: not published (CBBD terms s.5, takedown 2026-12-07). Local only;
+# rebuild with scripts/build_lines_close_v1.py from data/raw/cbbd lines.
+data/processed/lines/lines_close_v1.parquet
+data/processed/lines/lines_close_v2_verified.parquet
+data/processed/lines/lines_open_close_v1.parquet
